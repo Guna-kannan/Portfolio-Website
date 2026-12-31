@@ -1,13 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <!-- <link rel="icon" type="image/svg+xml" href="/" /> -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Guna K - Software & GenAI Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guna K — UI/UX Design, Full-Stack Development & AI/ML</title>
+    <meta
+      name="description"
+      content="Explore Guna K’s work in UI/UX, web and mobile development, AI and machine learning. Projects, internships, tools and certifications."
+    />
+    <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div id="boot" role="status">
+      <div class="bootKeys" aria-hidden="true"><b>G</b><b>K</b><b>↵</b></div>
+      <small>Loading portfolio</small>
+      <div class="meter"></div>
+    </div>
+    <div id="pointer" aria-hidden="true"></div>
+    <div class="sky"></div>
+    <canvas aria-hidden="true"></canvas>
+    <header>
+      <a class="key" href="#home" aria-label="Home">GK</a
+      ><a href="#home">Guna K</a
+      ><button id="menu" aria-expanded="false" aria-controls="links">
+        Menu <i></i>
+      </button>
+    </header>
+    <nav id="links" hidden>
+      <a href="#home">Home</a><a href="#about">About</a
+      ><a href="#craft">Craft</a><a href="#ai">AI & ML</a
+      ><a href="#projects">Projects</a><a href="#experience">Experience</a
+      ><a href="#certifications">Certifications</a><a href="#contact">Contact</a
+      ><a download href="/Guna-K-Portfolio-CV.pdf">Résumé ↓</a>
+    </nav>
+    <main>
+      <section id="home">
+        <div class="note">
+          That’s me.<br />Headphones on, mid-build.<svg viewBox="0 0 100 80">
+            <path d="M95 3Q82 55 6 70m16-17L5 70l23 5" />
+          </svg>
+        </div>
+        <h1>Design.<br />Code. <br />AI.</h1>
+        <div class="lead">
+          <p>
+            I’m Guna, based in Chennai. I turn Figma designs into web and mobile
+            apps and build AI tools that work with real documents and data.
+          </p>
+          <div class="actions">
+            <a class="dark" href="#projects">See selected work ↗</a
+            ><a href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+      <section id="keys">
+        <div class="caption">
+          <small>Guna K · Open to opportunities</small>UI/UX Design · Full-Stack
+          · AI & ML
+        </div>
+      </section>
+      <section id="about">
+        <div class="bio">
+          <small>( About )</small>
+          <h2>From a Figma screen to a working product.</h2>
+          <p>
+            I study Computer Science at SRM IST in Chennai. At BrainMint, I
+            checked screens against Figma designs and fixed UI issues. At
+            Infogreen, I cut page load time by 40%. My AI projects include a PDF
+            assistant and a fraud detection API.
+          </p>
+          <div class="stats">
+            <div>8.71<small>CGPA / 10</small></div>
+            <div>2028<small>Graduation</small></div>
+            <div>
+              <a href="#certifications"
+                >3 ↗<small>Cloud & AI credentials</small></a
+              >
+            </div>
+            <div>
+              <a href="/Guna-K-Portfolio-CV.pdf" download>CV ↓</a
+              ><small>Download résumé</small>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="craft">
+        <small>( What I do )</small>
+        <h2 class="back">Three crafts,<br />one workflow.</h2>
+        <div class="panel skills"></div>
+      </section>
+      <section id="ai">
+        <small>( Artificial intelligence )</small>
+        <h2 class="back">From data<br />to decisions.</h2>
+        <div class="panel skills"></div>
+      </section>
+      <section id="projects">
+        <small>( Selected work )</small>
+        <h2>Things I’ve built.</h2>
+        <div class="preview"></div>
+        <div class="details"></div>
+      </section>
+      <section id="experience">
+        <small>( The path )</small>
+        <h2>Where I’ve been.</h2>
+        <div class="panel job"></div>
+      </section>
+      <section id="certifications">
+        <small>( Learning record )</small>
+        <h2>Certifications.</h2>
+        <div class="panel awards">
+          <div id="credential" aria-live="polite"></div>
+          <button class="extra" data-info="courses">
+            Coursework & education ↗
+          </button>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="invite">
+          <small>( Let’s build together )</small>
+          <h2>Have a <br />project <br />in mind?</h2>
+          <p>
+            I’m open to UI/UX designer, full-stack developer, AI developer and
+            machine learning roles, including internships.
+          </p>
+          <a class="lime" href="mailto:guna.k.career@gmail.com">Let’s talk →</a>
+          <div class="social">
+            <a href="https://github.com/Guna-kannan">GitHub ↗</a
+            ><a href="https://www.linkedin.com/in/guna-k-career/">LinkedIn ↗</a
+            ><a download href="/Guna-K-Portfolio-CV.pdf">Résumé ↓</a>
+          </div>
+        </div>
+        <strong>Say hi.</strong>
+      </section>
+    </main>
+    <dialog aria-labelledby="infoTitle">
+      <form method="dialog"><button aria-label="Close details">×</button></form>
+      <div id="info"></div>
+    </dialog>
+    <div id="track"></div>
+    <footer>
+      <output>00:00:00</output>
+      <div class="timeline"></div>
+      <div class="themes">
+        <button>Day</button><button>Dusk</button><button>Night</button>
+      </div>
+    </footer>
+    <script type="module" src="/main.js"></script>
   </body>
 </html>

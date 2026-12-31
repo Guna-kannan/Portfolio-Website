@@ -1,4 +1,11 @@
 node_modules/
+dist/
+.npm-cache/
 .vite/
-*.tsbuildinfo
+.vercel/
+.env*
+!.env.example
 .DS_Store
+# Local-only first prototype and older targeted résumé
+/computer.js
+/public/Guna-K-Resume.pdf
